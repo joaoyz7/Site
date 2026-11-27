@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Jardim com folhagens em tons de verde">
+  <defs>
+    <path id="leaf" d="M0 0C30-60 110-70 170-10C110 40 30 40 0 0Z"/>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DCE6D7"/>
+      <stop offset="1" stop-color="#F5F6F1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#sky)"/>
+  <circle cx="570" cy="290" r="125" fill="#F5F6F1"/>
+  <circle cx="570" cy="290" r="85" fill="#EEF1E6"/>
+
+  <!-- colinas -->
+  <path d="M0 640C200 540 420 560 800 620V1000H0Z" fill="#C5D4C0"/>
+  <path d="M0 740C250 650 520 710 800 690V1000H0Z" fill="#9DB59A"/>
+  <path d="M0 840C300 770 520 830 800 790V1000H0Z" fill="#4F7F62"/>
+  <path d="M0 925C250 885 520 945 800 900V1000H0Z" fill="#1F4D3A"/>
+
+  <!-- folhagem esquerda -->
+  <g>
+    <use href="#leaf" transform="translate(150 990) rotate(-118) scale(2.1)" fill="#2F6A4F"/>
+    <use href="#leaf" transform="translate(150 990) rotate(-95) scale(2.5)" fill="#1F4D3A"/>
+    <use href="#leaf" transform="translate(150 990) rotate(-68) scale(2.2)" fill="#6E9A78"/>
+    <use href="#leaf" transform="translate(150 990) rotate(-42) scale(1.6)" fill="#2F6A4F"/>
+  </g>
+
+  <!-- folhagem direita -->
+  <g>
+    <use href="#leaf" transform="translate(650 995) rotate(-62) scale(2.0)" fill="#2F6A4F"/>
+    <use href="#leaf" transform="translate(650 995) rotate(-85) scale(2.7)" fill="#1F4D3A"/>
+    <use href="#leaf" transform="translate(650 995) rotate(-112) scale(2.2)" fill="#6E9A78"/>
+    <use href="#leaf" transform="translate(650 995) rotate(-140) scale(1.5)" fill="#2F6A4F"/>
+  </g>
+
+  <!-- planta de caule fino ao centro -->
+  <path d="M400 1000C400 900 410 800 395 700" fill="none" stroke="#1F4D3A" stroke-width="6" stroke-linecap="round"/>
+  <use href="#leaf" transform="translate(400 930) rotate(-30) scale(0.7)" fill="#6E9A78"/>
+  <use href="#leaf" transform="translate(402 880) rotate(-150) scale(0.7)" fill="#2F6A4F"/>
+  <use href="#leaf" transform="translate(402 830) rotate(-35) scale(0.6)" fill="#6E9A78"/>
+  <use href="#leaf" transform="translate(398 780) rotate(-145) scale(0.6)" fill="#2F6A4F"/>
+  <use href="#leaf" transform="translate(396 735) rotate(-55) scale(0.5)" fill="#6E9A78"/>
+
+  <!-- flores -->
+  <g fill="#F5F6F1">
+    <circle cx="260" cy="860" r="14"/><circle cx="500" cy="880" r="12"/><circle cx="560" cy="840" r="10"/>
+    <circle cx="330" cy="900" r="10"/><circle cx="120" cy="880" r="12"/>
+  </g>
+  <g fill="#9DB59A">
+    <circle cx="260" cy="860" r="5"/><circle cx="500" cy="880" r="4.5"/><circle cx="560" cy="840" r="4"/>
+    <circle cx="330" cy="900" r="4"/><circle cx="120" cy="880" r="4.5"/>
+  </g>
+</svg>
